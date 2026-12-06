@@ -2,7 +2,7 @@ I've been building software for 14+ years, mostly apps that talk to hardware: An
 
 ### What I'm building
 
-- **[Colorbook](https://github.com/send2zubair/colorbook)** – offline Android app for building colour palettes from classic colour combinations, colour theory or photos, with mockup previews and accessibility checks (Tauri, Rust, SvelteKit). Close to release.
+- **Colorbook** – offline Android app for building colour palettes from classic colour combinations, colour theory or photos, with mockup previews and accessibility checks (Tauri, Rust, SvelteKit). Close to release.
 - **Guardian** – parental-control app for Android (Kotlin). Close to release.
 - **AppMirror** – mirror and control Android and iOS devices for testing, with an MCP server so AI agents can drive real devices (TypeScript)
 - **OpenBrain** – local-first personal memory system with a web dashboard and background AI agents, plus an Android client
