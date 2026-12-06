@@ -1,5 +1,3 @@
-## Hi, I'm Zubair
-
 I've been building software for 14+ years, mostly apps that talk to hardware: Android, iOS and desktop apps for devices over BLE, Wi-Fi and more. These days I spend my spare time exploring AI and building tools and apps I want to use myself.
 
 ### What I'm building
